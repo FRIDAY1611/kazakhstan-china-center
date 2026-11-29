@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-cooperation",
+      "title": "哈方请求1520毫米宽轨铁路延伸进中国境内",
+      "summary": "哈萨克斯坦提出将1520毫米宽轨铁路修进中国境内，同期中哈讨论扩大货运规模与发展交通基础设施，双方还探讨联合能源研究中心与电网项目；地方合作与人员往来同步推进。",
+      "date": "2026-11-29",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "金融与物流",
+        "市场与产业"
+      ],
+      "url": "insights/2026-11-29-cooperation.html",
+      "cover": "insights/covers/2026-11-29-cooperation.svg",
+      "coverAlt": "中哈合作封面：哈方请求1520毫米宽轨铁路延伸进中国境内"
+    },
+    {
+      "slug": "2026-11-29-policy",
+      "title": "哈地方议会选举启动 逾万候选人角逐3447席",
+      "summary": "哈萨克斯坦地方议会非例行选举启动，逾万名候选人角逐3447席[3]；托卡耶夫国情咨文专家研讨会在安卡拉举行[2]；中国国家能源局负责人会见哈能源部长[7]，驻哈大使会见亚信新任秘书长[20]。本期聚焦政策与监管信号。",
+      "date": "2026-11-29",
+      "kind": "daily",
+      "theme": "policy",
+      "tags": [
+        "政策与监管",
+        "中哈合作"
+      ],
+      "url": "insights/2026-11-29-policy.html",
+      "cover": "insights/covers/2026-11-29-policy.svg",
+      "coverAlt": "政策与监管封面：哈地方议会选举启动 逾万候选人角逐3447席"
+    },
+    {
+      "slug": "2026-11-29-market",
+      "title": "阿拉木图热电2号厂首台西门子燃气轮机热态启动",
+      "summary": "阿拉木图热电2号厂完成首台西门子178.5兆瓦燃气轮机热态启动，气化改造进度达97%；热电3号厂因复杂地质与拆除工作受阻。Baiterek控股计划2027年提供8万亿坚戈经济支持，日本对中亚投资3万亿日元。",
+      "date": "2026-11-29",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "行业观察"
+      ],
+      "url": "insights/2026-11-29-market.html",
+      "cover": "insights/covers/2026-11-29-market.svg",
+      "coverAlt": "市场与产业封面：阿拉木图热电2号厂首台西门子燃气轮机热态启动"
+    },
+    {
+      "slug": "2026-11-29-guide-visa-work-permit",
+      "title": "赴哈签证与工作许可衔接办理步骤",
+      "summary": "面向拟派驻哈萨克斯坦的中国企业人员，梳理商务签证、工作许可、临时居留三者的先后顺序、材料清单与常见延误点，给出可执行的办理节奏与避坑建议。",
+      "date": "2026-11-29",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管"
+      ],
+      "url": "insights/2026-11-29-guide-visa-work-permit.html",
+      "cover": "insights/covers/2026-11-29-guide-visa-work-permit.svg",
+      "coverAlt": "落地观察封面：赴哈签证与工作许可衔接办理步骤"
+    },
+    {
+      "slug": "2026-11-29-industry-logistics",
+      "title": "哈萨克斯坦跨境物流：通道扩容下的仓储与换装机会",
+      "summary": "哈萨克斯坦过境运输量持续增长，但口岸换装、仓储与冷链能力滞后于通道扩张。中国企业应优先布局换装场站、保税仓与冷链节点，而非重资产进入公路运输。",
+      "date": "2026-11-29",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "物流仓储",
+        "金融与物流"
+      ],
+      "url": "insights/2026-11-29-industry-logistics.html",
+      "cover": "insights/covers/2026-11-29-industry-logistics.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦跨境物流：通道扩容下的仓储与换装机会"
+    },
+    {
       "slug": "2026-11-28-industry-ecommerce",
       "title": "哈萨克斯坦跨境电商：平台格局初定，本地化是下一程",
       "summary": "哈萨克斯坦电商市场由 Kaspi 主导，Wildberries 与 Ozon 加速渗透，中国消费品机会集中在本地仓、支付合规与差异化选品，但需应对清关与竞争壁垒。",

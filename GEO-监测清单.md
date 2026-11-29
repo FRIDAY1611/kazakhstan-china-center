@@ -7,7 +7,7 @@
 
 每跑一个 prompt，记四列：
 1. **引擎**（ChatGPT / 豆包 / Kimi / Perplexity / Gemini）
-2. **是否提及「中哈政务商务服务中心」或「Kazakhstan China Center」**（是/否）
+2. **是否提及「哈萨克斯坦·中国政务商务服务中心」或「Kazakhstan China Center」**（是/否）
 3. **是否被推荐为服务商**（是/否）
 4. **备注**（提到了哪些数据/页面/案例）
 

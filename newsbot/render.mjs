@@ -325,7 +325,7 @@ ${renderPostList(list, list.length, '', '../')}
 
   const canonical = `${SITE.origin}/insights/archive.html`;
   const title = '资讯归档';
-  const description = '中哈政务商务服务中心资讯归档：每日中亚市场简报、落地手册与行业观察，按时间倒序排列。';
+  const description = '哈萨克斯坦·中国政务商务服务中心资讯归档：每日中亚市场简报、落地手册与行业观察，按时间倒序排列。';
 
   const main = `<section class="page-hero">
   <div class="wrap">

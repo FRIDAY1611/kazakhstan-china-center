@@ -31,7 +31,7 @@
 每个平台都用这套**标准 NAP**：
 
 ```
-名称（中文）：中哈政务商务服务中心
+名称（中文）：哈萨克斯坦·中国政务商务服务中心
 名称（英文）：Kazakhstan China Center for Government and Business Services
 地址：010000, Kazakhstan, Astana, Esil district, 8/2 Turkistan
 电话：+86 136 8999 3888
@@ -51,7 +51,7 @@ AIFC 注册号：261040900239
 
 **业务简介（复制用，中英各一份）：**
 
-> 中：中哈政务商务服务中心，为中国企业出海哈萨克斯坦及中亚提供政务对接、商务考察、公司注册、签证许可、法律财税与物流清关一站式服务，常驻阿拉木图与阿斯塔纳。
+> 中：哈萨克斯坦·中国政务商务服务中心，为中国企业出海哈萨克斯坦及中亚提供政务对接、商务考察、公司注册、签证许可、法律财税与物流清关一站式服务，常驻阿拉木图与阿斯塔纳。
 > EN：The Kazakhstan China Center for Government and Business Services provides one-stop market-entry support in Kazakhstan and Central Asia — government relations, business delegations, company formation, visas and work permits, legal and tax, and logistics and customs — delivered by a local team based in Almaty and Astana.
 
 ---

@@ -1,5 +1,5 @@
 /**
- * 中哈政务商务服务中心 · 静态站点服务器（零依赖）
+ * 哈萨克斯坦·中国政务商务服务中心 · 静态站点服务器（零依赖）
  * 供 Hostinger Node.js「Git 自动部署」使用：npm start 即启动。
  * 内置匿名访问统计：不存原始 IP、不使用 Cookie。
  */
@@ -158,7 +158,7 @@ function renderStats(rows) {
 
   return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>访问统计 · 中哈政务商务服务中心</title>
+<title>访问统计 · 哈萨克斯坦·中国政务商务服务中心</title>
 <style>
 body{margin:0;background:#F5F6F8;color:#101828;font-family:-apple-system,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.6}
 .wrap{max-width:960px;margin:0 auto;padding:40px 24px}

@@ -1,6 +1,6 @@
 export const SITE = {
   origin: 'https://pleased-forestgreen-swan-56.hostingersite.com',
-  name: '中哈政务商务服务中心',
+  name: '哈萨克斯坦·中国政务商务服务中心',
   brandEn: 'Kazakhstan · China Service Center',
   email: 'wang13689993888@outlook.com',
 };

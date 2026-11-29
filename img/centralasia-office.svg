@@ -9,7 +9,7 @@
   <circle cx="700" cy="200" r="240" fill="#7C97BC" opacity="0.10"/>
   <circle cx="180" cy="1000" r="210" fill="#C0A374" opacity="0.11"/>
   <g font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
-    <text x="450" y="552" font-size="32" fill="#3E5B85" font-weight="500">中哈政务商务服务中心团队</text>
+    <text x="450" y="552" font-size="32" fill="#3E5B85" font-weight="500">哈萨克斯坦·中国政务商务服务中心团队</text>
     <text x="450" y="596" font-size="16" fill="#8A94A3" letter-spacing="2">图片占位 · 待替换实拍</text>
   </g>
 </svg>

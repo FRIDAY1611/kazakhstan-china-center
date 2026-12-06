@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "slug": "2026-12-06-cooperation",
+      "title": "中哈投资组合推进至1246亿美元",
+      "summary": "中哈投资组合推进至1246亿美元，地方合作论坛与教育、物流、口岸通道多条线索同步推进；霍尔果斯年内班列突破9000列，哈方提议制定中国中亚物流战略。",
+      "date": "2026-12-06",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "金融与物流",
+        "落地观察"
+      ],
+      "url": "insights/2026-12-06-cooperation.html",
+      "cover": "insights/covers/2026-12-06-cooperation.svg",
+      "coverAlt": "中哈合作封面：中哈投资组合推进至1246亿美元"
+    },
+    {
+      "slug": "2026-12-06-logistics",
+      "title": "哈央行维持基准利率15.75%，Freedom诉讼与信贷新规并行",
+      "summary": "12月4日，哈萨克斯坦央行维持基准利率15.75%不变，行长建议储蓄坚戈。Freedom Holding遭SEC起诉，但哈央行与ARDFR声明其本地银行、券商和保险公司非被告且运营正常。信贷合同变更新规生效，阿克托别机场开建两处航空燃料设施。",
+      "date": "2026-12-06",
+      "kind": "daily",
+      "theme": "logistics",
+      "tags": [
+        "金融与物流",
+        "政策与监管",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-06-logistics.html",
+      "cover": "insights/covers/2026-12-06-logistics.svg",
+      "coverAlt": "金融与物流封面：哈央行维持基准利率15.75%，Freedom诉讼与信贷新规并行"
+    },
+    {
+      "slug": "2026-12-06-guide-visa-work-permit",
+      "title": "哈萨克斯坦签证工作许可与居留衔接办理步骤",
+      "summary": "本手册按步骤说明哈萨克斯坦商务签证、工作许可和临时居留的衔接流程，列出各环节所需材料与常见卡点，帮助企业外派人员提前规划、减少延误。",
+      "date": "2026-12-06",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-06-guide-visa-work-permit.html",
+      "cover": "insights/covers/2026-12-06-guide-visa-work-permit.svg",
+      "coverAlt": "落地观察封面：哈萨克斯坦签证工作许可与居留衔接办理步骤"
+    },
+    {
+      "slug": "2026-12-06-industry-logistics",
+      "title": "哈萨克斯坦跨境物流：通道扩容下的仓储与换装机会",
+      "summary": "哈萨克斯坦作为中欧中亚班列关键过境国，通道能力与仓储配套存在结构性缺口。本文分析口岸换装、公路运输、保税冷链的竞争格局与准入政策，判断中国企业应从换装场站、保税仓、冷链节点等环节切入，并提示政策与合规风险。",
+      "date": "2026-12-06",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "物流仓储",
+        "金融与物流"
+      ],
+      "url": "insights/2026-12-06-industry-logistics.html",
+      "cover": "insights/covers/2026-12-06-industry-logistics.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦跨境物流：通道扩容下的仓储与换装机会"
+    },
+    {
       "slug": "2026-12-05-cooperation",
       "title": "中哈地方合作论坛落地南京，1246亿美元投资组合推进",
       "summary": "第四届中哈地方合作论坛在南京举办，哈方贸易和一体化部长会见新疆党委副书记；中哈推进1246亿美元投资组合，哈方提议制定中国中亚物流战略，霍尔果斯口岸年内中欧中亚班列突破9000列。",

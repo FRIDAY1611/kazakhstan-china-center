@@ -86,7 +86,7 @@
   </url>
 <url>
     <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -133,6 +133,36 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pleased-forestgreen-swan-56.hostingersite.com/cases.html" />
   </url>
 
+  <url>
+    <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-07-cooperation.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-07-market.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-07-logistics.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-07-guide-tax-accounting.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-07-industry-machinery.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/2026-12-06-cooperation.html</loc>
     <lastmod>2026-12-06</lastmod>
@@ -489,7 +519,7 @@
   </url>
   <url>
     <loc>https://pleased-forestgreen-swan-56.hostingersite.com/insights/archive.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

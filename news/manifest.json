@@ -1,6 +1,64 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-market",
+      "title": "哈萨克斯坦旅游投资前九月达1.3万亿坚戈",
+      "summary": "哈萨克斯坦前三季度旅游投资1.3万亿坚戈、同比增68%；财政部在15亿美元发债备忘录中把国企调查列为风险；2027年全球增长约3%，能源基建受关注；土库曼对中亚出口增28.9%。",
+      "date": "2026-12-08",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "行业观察"
+      ],
+      "url": "insights/2026-12-08-market.html",
+      "cover": "insights/covers/2026-12-08-market.svg",
+      "coverAlt": "市场与产业封面：哈萨克斯坦旅游投资前九月达1.3万亿坚戈"
+    },
+    {
+      "slug": "2026-12-08-policy",
+      "title": "哈总理称水价过低，要求重审水资源 tariff",
+      "summary": "哈萨克斯坦总理 Bektenov 在政府会议上称水价过低、无人节水，要求重审水资源 tariff；同日另有卫星制造发射计划等消息。本期聚焦政策与监管信号。",
+      "date": "2026-12-08",
+      "kind": "daily",
+      "theme": "policy",
+      "tags": [
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-08-policy.html",
+      "cover": "insights/covers/2026-12-08-policy.svg",
+      "coverAlt": "政策与监管封面：哈总理称水价过低，要求重审水资源 tariff"
+    },
+    {
+      "slug": "2026-12-08-guide-employment",
+      "title": "哈萨克斯坦本地用工与社保合规落地步骤",
+      "summary": "面向在哈中国企业，梳理本地与外籍员工雇佣、劳动合同签订、社保缴款、本地员工比例与配额申请的操作顺序，标注常见卡点与需向官方确认的事项。",
+      "date": "2026-12-08",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-08-guide-employment.html",
+      "cover": "insights/covers/2026-12-08-guide-employment.svg",
+      "coverAlt": "落地观察封面：哈萨克斯坦本地用工与社保合规落地步骤"
+    },
+    {
+      "slug": "2026-12-08-industry-auto-parts",
+      "title": "哈萨克斯坦汽配市场：本地组装提速下的进口替代窗口",
+      "summary": "哈萨克斯坦汽车保有量持续增长、本地组装产能扩张，但零部件本地化率偏低，进口依赖短期内难以改变。OTTC认证与EAEU技术法规构成准入壁垒，售后渠道分散。中国企业宜以易损件与售后供应链为切口，同步布局认证与本地仓配。",
+      "date": "2026-12-08",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "汽车汽配",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-08-industry-auto-parts.html",
+      "cover": "insights/covers/2026-12-08-industry-auto-parts.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦汽配市场：本地组装提速下的进口替代窗口"
+    },
+    {
       "slug": "2026-12-07-cooperation",
       "title": "中哈有色金属矿业签署合作备忘录，减贫合作中心同步推介",
       "summary": "中国有色金属工业协会与哈萨克斯坦矿业联盟签署合作备忘录，推动有色金属矿业务实合作[14]；中国—中亚减贫合作中心在哈萨克斯坦举行推介会[28]。同期，面向中亚的中企出海研修课程在上海开班[22][24]。",

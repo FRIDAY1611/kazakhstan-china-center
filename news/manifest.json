@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "slug": "2026-12-16-market",
+      "title": "哈国油签10份勘探合同，IT服务规模达2.9万亿坚戈",
+      "summary": "哈萨克斯坦国家石油天然气公司KazMunayGas与能源部签署10份油气勘探开发合同，覆盖五个地区；2025年IT服务规模达2.9万亿坚戈，同比增长47.2%；Kazatomprom与美国Kairos Power签署多年天然铀供应协议。",
+      "date": "2026-12-16",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "行业观察"
+      ],
+      "url": "insights/2026-12-16-market.html",
+      "cover": "insights/covers/2026-12-16-market.svg",
+      "coverAlt": "市场与产业封面：哈国油签10份勘探合同，IT服务规模达2.9万亿坚戈"
+    },
+    {
+      "slug": "2026-12-16-cooperation",
+      "title": "哈矿业联盟与中国有色金属工业协会签署合作备忘录",
+      "summary": "哈萨克斯坦矿业联盟与中国有色金属工业协会签署合作备忘录，为中哈矿业产业链对接提供新通道；同期哈美在G20期间签署核能、航空与AI协议，哈方与辉瑞建成中亚首条20价肺炎疫苗产线。",
+      "date": "2026-12-16",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-16-cooperation.html",
+      "cover": "insights/covers/2026-12-16-cooperation.svg",
+      "coverAlt": "中哈合作封面：哈矿业联盟与中国有色金属工业协会签署合作备忘录"
+    },
+    {
+      "slug": "2026-12-16-policy",
+      "title": "哈萨克斯坦签署阿尔忒弥斯协定，探月联盟扩至79国",
+      "summary": "哈萨克斯坦签署阿尔忒弥斯协定，参与国增至79个[15]；俄哈合资轻钢型材厂落地彼得罗巴甫洛夫斯克，设计年产能4000吨[16]；吉尔吉斯斯坦部分预算单位人员可获最高50%岗位工资补贴[27]。",
+      "date": "2026-12-16",
+      "kind": "daily",
+      "theme": "policy",
+      "tags": [
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-16-policy.html",
+      "cover": "insights/covers/2026-12-16-policy.svg",
+      "coverAlt": "政策与监管封面：哈萨克斯坦签署阿尔忒弥斯协定，探月联盟扩至79国"
+    },
+    {
+      "slug": "2026-12-16-guide-logistics-customs",
+      "title": "中哈物流与清关落地：班列与卡车选择及在途管理",
+      "summary": "面向准备进入哈萨克斯坦的中国企业，按运输方式选择、报关单据准备、口岸通关时效、在途跟踪与异常处理四个环节，给出可执行的操作顺序与常见卡点，涉及费率与周期均以官方最新规定为准。",
+      "date": "2026-12-16",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "金融与物流"
+      ],
+      "url": "insights/2026-12-16-guide-logistics-customs.html",
+      "cover": "insights/covers/2026-12-16-guide-logistics-customs.svg",
+      "coverAlt": "落地观察封面：中哈物流与清关落地：班列与卡车选择及在途管理"
+    },
+    {
+      "slug": "2026-12-16-industry-agri-machinery",
+      "title": "哈萨克斯坦农机市场：存量更新窗口与中国企业切入路径",
+      "summary": "哈萨克斯坦耕地规模居中亚首位，农机保有量老化、更新需求集中释放，政府以补贴和融资租赁托底。中国农机凭性价比与交付速度具备切入空间，但认证、售后网络与本地组装是主要卡点。",
+      "date": "2026-12-16",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "农业农机",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-16-industry-agri-machinery.html",
+      "cover": "insights/covers/2026-12-16-industry-agri-machinery.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦农机市场：存量更新窗口与中国企业切入路径"
+    },
+    {
       "slug": "2026-12-14-market",
       "title": "IEA下调2027年全球石油过剩预期34%",
       "summary": "国际能源署12月报告将2027年全球石油过剩预期下调34%至每日250万桶，全球供应预计日均1.069亿桶。哈萨克斯坦食品生产商要求本国商品占货架至少60%并呼吁更易获得的融资。TAM Oil计划2027年启动阿克托别州Tamdykol油田开采，开发期32年。",

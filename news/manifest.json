@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "slug": "2026-12-17-market",
+      "title": "哈国GDP 35年增26倍，铀供应与制造项目同步推进",
+      "summary": "哈国统计部门披露35年经济成绩单：GDP从119亿美元增至3060亿美元，外贸额增近16倍，中小企业占比超40%。同期Kazatomprom签下对美多年期天然铀供应协议，卡拉干达州卡车与道路机械制造投产，奥瑞金二片罐项目推进。",
+      "date": "2026-12-17",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "中哈合作",
+        "行业观察"
+      ],
+      "url": "insights/2026-12-17-market.html",
+      "cover": "insights/covers/2026-12-17-market.svg",
+      "coverAlt": "市场与产业封面：哈国GDP 35年增26倍，铀供应与制造项目同步推进"
+    },
+    {
+      "slug": "2026-12-17-cooperation",
+      "title": "哈政府批准哈铜硫酸项目投资协议，中哈产能与科教合作同步推进",
+      "summary": "哈萨克斯坦政府批准哈铜硫酸项目投资协议，标志资源深加工项目进入落地阶段；中国石油大学（华东）与哈国立里海工艺和工程大学深化合作，哈企业家参访杭州AI城市客厅，中哈合作向科教与地方层面延伸。",
+      "date": "2026-12-17",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "市场与产业",
+        "落地观察"
+      ],
+      "url": "insights/2026-12-17-cooperation.html",
+      "cover": "insights/covers/2026-12-17-cooperation.svg",
+      "coverAlt": "中哈合作封面：哈政府批准哈铜硫酸项目投资协议，中哈产能与科教合作同步推进"
+    },
+    {
+      "slug": "2026-12-17-guide-import-export",
+      "title": "哈萨克斯坦进出口与EAC认证落地操作指南",
+      "summary": "本手册聚焦哈萨克斯坦进口许可、关税归类与EAC符合性评估的实际操作，提供从单证准备到认证排期的分步指引，帮助中国企业将合规环节嵌入上市时间表，避免因认证延误导致清关受阻或上市推迟。",
+      "date": "2026-12-17",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-17-guide-import-export.html",
+      "cover": "insights/covers/2026-12-17-guide-import-export.svg",
+      "coverAlt": "落地观察封面：哈萨克斯坦进出口与EAC认证落地操作指南"
+    },
+    {
+      "slug": "2026-12-17-industry-energy-mining",
+      "title": "哈萨克斯坦能源矿业：中资从买矿转向卖设备与服务",
+      "summary": "哈萨克斯坦石油、铀与铜金稀土资源禀赋突出，但上游准入趋严、国际巨头主导格局稳固。中资的增量机会不在买矿，而在钻采设备、备件耗材、维保与工程服务等采购与运维环节，需以本地化与合规能力换取长期订单。",
+      "date": "2026-12-17",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "能源矿业",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-17-industry-energy-mining.html",
+      "cover": "insights/covers/2026-12-17-industry-energy-mining.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦能源矿业：中资从买矿转向卖设备与服务"
+    },
+    {
       "slug": "2026-12-16-market",
       "title": "哈国油签10份勘探合同，IT服务规模达2.9万亿坚戈",
       "summary": "哈萨克斯坦国家石油天然气公司KazMunayGas与能源部签署10份油气勘探开发合同，覆盖五个地区；2025年IT服务规模达2.9万亿坚戈，同比增长47.2%；Kazatomprom与美国Kairos Power签署多年天然铀供应协议。",

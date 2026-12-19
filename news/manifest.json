@@ -1,6 +1,65 @@
 {
   "posts": [
     {
+      "slug": "2026-12-19-market",
+      "title": "哈萨克斯坦前十个月贸易顺差222亿美元，同比增75.9%",
+      "summary": "哈萨克斯坦前10个月贸易顺差同比增75.9%至222亿美元，外贸额1308亿美元；但2025年500强企业中54%营收增速低于通胀，三分之一名义营收下滑。乌兹别克斯坦冬季暂停对东向天然气出口，吉尔吉斯斯坦提出电力出口目标。",
+      "date": "2026-12-19",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "行业观察"
+      ],
+      "url": "insights/2026-12-19-market.html",
+      "cover": "insights/covers/2026-12-19-market.svg",
+      "coverAlt": "市场与产业封面：哈萨克斯坦前十个月贸易顺差222亿美元，同比增75.9%"
+    },
+    {
+      "slug": "2026-12-19-cooperation",
+      "title": "哈能源部副部长访华，中哈地铁车辆在大连下线",
+      "summary": "哈萨克斯坦能源部副部长率团访问中国[9]；中国出口哈萨克斯坦首批两列地铁车辆在辽宁大连下线[19]；银龙股份称协同出海模式在哈萨克斯坦等项目验证成效[5]；中国石油大学（华东）与哈国立里海工艺和工程大学深化合作[35]。",
+      "date": "2026-12-19",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-19-cooperation.html",
+      "cover": "insights/covers/2026-12-19-cooperation.svg",
+      "coverAlt": "中哈合作封面：哈能源部副部长访华，中哈地铁车辆在大连下线"
+    },
+    {
+      "slug": "2026-12-19-guide-company-registration",
+      "title": "哈萨克斯坦注册公司与开户实操路径",
+      "summary": "面向拟在哈萨克斯坦设立实体的中国企业，梳理本地有限责任公司（ТОО）与AIFC两条注册路径的选择逻辑、材料准备与办理顺序，并说明银行开户反洗钱尽调的常见问询与应对准备。",
+      "date": "2026-12-19",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管"
+      ],
+      "url": "insights/2026-12-19-guide-company-registration.html",
+      "cover": "insights/covers/2026-12-19-guide-company-registration.svg",
+      "coverAlt": "落地观察封面：哈萨克斯坦注册公司与开户实操路径"
+    },
+    {
+      "slug": "2026-12-19-industry-ecommerce",
+      "title": "哈萨克斯坦跨境电商：平台格局已定，本地仓是胜负手",
+      "summary": "哈萨克斯坦电商渗透率仍处上升期，Kaspi主导本地支付与履约，Wildberries与Ozon以俄语区供应链切入。中国企业的可行路径是借平台流量、补本地仓与清关短板，而非自建独立站。",
+      "date": "2026-12-19",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "跨境电商",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-19-industry-ecommerce.html",
+      "cover": "insights/covers/2026-12-19-industry-ecommerce.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦跨境电商：平台格局已定，本地仓是胜负手"
+    },
+    {
       "slug": "2026-12-18-policy",
       "title": "香港、澳门与哈萨克斯坦互免签证安排同日更新",
       "summary": "香港与哈萨克斯坦签署互免签证协定修订议定书[4]，澳门与哈萨克斯坦互免签证入境逗留期限将延长[26]。两项安排同日更新，指向人员往来便利化，但具体条款与生效时间仍待官方公布。",

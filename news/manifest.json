@@ -1,6 +1,82 @@
 {
   "posts": [
     {
+      "slug": "2026-12-26-market",
+      "title": "中资油企拟在哈东采油590万吨，乌兹别克斯坦推新工业政策",
+      "summary": "哈萨克斯坦工业发展基金2026年向实体经济投资超1万亿坚戈；中资「Тарбагатай Мунай」计划在萨雷布拉克油田采油590万吨；乌兹别克斯坦宣布新工业政策；液化石油气对乌、吉、塔到岸价一周上涨至810-850美元/吨。",
+      "date": "2026-12-26",
+      "kind": "daily",
+      "theme": "market",
+      "tags": [
+        "市场与产业",
+        "中哈合作"
+      ],
+      "url": "insights/2026-12-26-market.html",
+      "cover": "insights/covers/2026-12-26-market.svg",
+      "coverAlt": "市场与产业封面：中资油企拟在哈东采油590万吨，乌兹别克斯坦推新工业政策"
+    },
+    {
+      "slug": "2026-12-26-cooperation",
+      "title": "中哈签署公路运输发展协议，阿拉木图设北斗合作节点",
+      "summary": "哈萨克斯坦与中国交通运输部长签署公路运输发展协议[2]；中国—中亚北斗应用合作中心（哈萨克斯坦节点）在阿拉木图揭牌[44]；中土意企业投运哈新发电厂[27]；驻哈大使拜会哈库鲁尔泰主席[33]。",
+      "date": "2026-12-26",
+      "kind": "daily",
+      "theme": "cooperation",
+      "tags": [
+        "中哈合作",
+        "政策与监管",
+        "落地观察"
+      ],
+      "url": "insights/2026-12-26-cooperation.html",
+      "cover": "insights/covers/2026-12-26-cooperation.svg",
+      "coverAlt": "中哈合作封面：中哈签署公路运输发展协议，阿拉木图设北斗合作节点"
+    },
+    {
+      "slug": "2026-12-26-policy",
+      "title": "哈国拟推「黄金签证」，乌兹别克斯坦能源前高官被诉",
+      "summary": "哈萨克斯坦正筹备面向外国投资者、创业者和高技能人才的「黄金签证」，并研究手机与互联网基础资费方案；乌兹别克斯坦总统在议会讲话中点名前能源部长与前油气公司负责人，并披露经哈萨克斯坦的输油管道项目。",
+      "date": "2026-12-26",
+      "kind": "daily",
+      "theme": "policy",
+      "tags": [
+        "政策与监管",
+        "中哈合作"
+      ],
+      "url": "insights/2026-12-26-policy.html",
+      "cover": "insights/covers/2026-12-26-policy.svg",
+      "coverAlt": "政策与监管封面：哈国拟推「黄金签证」，乌兹别克斯坦能源前高官被诉"
+    },
+    {
+      "slug": "2026-12-26-guide-company-registration",
+      "title": "哈萨克斯坦公司注册与银行开户实操路径",
+      "summary": "面向拟在哈萨克斯坦设立实体的中国企业，说明本地有限责任公司（ТОО）与AIFC两条注册路径的选择逻辑、材料准备与办理顺序，并梳理银行开户反洗钱尽调的常见卡点与应对方式。",
+      "date": "2026-12-26",
+      "kind": "guide",
+      "tags": [
+        "落地观察",
+        "政策与监管",
+        "金融与物流"
+      ],
+      "url": "insights/2026-12-26-guide-company-registration.html",
+      "cover": "insights/covers/2026-12-26-guide-company-registration.svg",
+      "coverAlt": "落地观察封面：哈萨克斯坦公司注册与银行开户实操路径"
+    },
+    {
+      "slug": "2026-12-26-industry-ecommerce",
+      "title": "哈萨克斯坦跨境电商格局初定，中国消费品进入需过合规关",
+      "summary": "哈萨克斯坦电商市场由 Kaspi 主导，俄系平台 Wildberries 与 Ozon 加速渗透，跨境消费需求上升但物流与清关瓶颈明显。中国消费品具备供应链优势，但需应对认证、税务与本地化合规要求，建议以本地仓加平台合作模式分阶段进入。",
+      "date": "2026-12-26",
+      "kind": "industry",
+      "tags": [
+        "行业观察",
+        "跨境电商",
+        "市场与产业"
+      ],
+      "url": "insights/2026-12-26-industry-ecommerce.html",
+      "cover": "insights/covers/2026-12-26-industry-ecommerce.svg",
+      "coverAlt": "行业观察封面：哈萨克斯坦跨境电商格局初定，中国消费品进入需过合规关"
+    },
+    {
       "slug": "2026-12-25-market",
       "title": "哈国油牵头五方里海深层勘探，KMG PetroChem 拟发债 21 亿美元",
       "summary": "哈萨克斯坦国家石油天然气公司 KMG 与雪佛龙、壳牌、中海油、中石化签署联合体原则协议，KMG 持股 50%，勘探里海沉积盆地深层古生界；KMG PetroChem 拟发债 21 亿美元、10 年期、年息 5%，用于阿特劳州气处理项目。",
